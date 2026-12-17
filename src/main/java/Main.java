@@ -5,6 +5,6 @@ public class Main {
         Scanner scanner = new Scanner(System.in);
         System.out.println("Please enter you name: ");
         String name = scanner.nextLine();
-        System.out.println("Welcome " + name + "!");
+        System.out.println("Hello " + name + "!");
     }
 }
